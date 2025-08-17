@@ -1,0 +1,34 @@
+# Netscape HTTP Cookie File
+# http://curl.haxx.se/rfc/cookie_spec.html
+# This is a generated file!  Do not edit.
+
+.tiktok.com	TRUE	/	TRUE	1781421230	_ttp	2r3nWuI4XgEDTXd3jZrIZdrGQ2d
+.www.tiktok.com	TRUE	/	TRUE	1781336564	tiktok_webapp_theme	dark
+.www.tiktok.com	TRUE	/	TRUE	1761717210	delay_guest_mode_vid	5
+.tiktok.com	TRUE	/	FALSE	1767333270	d_ticket	f98c00ac785047ec7247e7650071b328bf05f
+.tiktok.com	TRUE	/	TRUE	1770968556	uid_tt	149dec8330b44bffffb263d87cc7b0d6c72634b58c6a1e411ee4e2fe60a309ab
+.tiktok.com	TRUE	/	TRUE	1770968556	uid_tt_ss	149dec8330b44bffffb263d87cc7b0d6c72634b58c6a1e411ee4e2fe60a309ab
+.tiktok.com	TRUE	/	TRUE	1770968556	sid_tt	5aad140dbf0113d06c1f1239422c5168
+.tiktok.com	TRUE	/	TRUE	1770968556	sessionid	5aad140dbf0113d06c1f1239422c5168
+.tiktok.com	TRUE	/	TRUE	1770968556	sessionid_ss	5aad140dbf0113d06c1f1239422c5168
+.tiktok.com	TRUE	/	FALSE	1786952568	store-idc	useast5
+.tiktok.com	TRUE	/	FALSE	1786952568	store-country-code	us
+.tiktok.com	TRUE	/	FALSE	1786952568	store-country-code-src	uid
+.tiktok.com	TRUE	/	FALSE	1786952568	tt-target-idc	useast8
+.tiktok.com	TRUE	/	FALSE	1786952568	tt-target-idc-sign	BTBSBqcHxJ5x-9_KlCEp9vze775CAo6ufGhdY7WPzaHTaIJvgoAIyfrlu_aDnPIgqsvNW1NJ7xkAUmzLprCTM9rHVq0jxZ0CXnaNati6scIN5JRUyBjhCq3E3b8Y_KKIXGlx_JM4S5A3DRFX1j5Tsdf_ep-9ENAFj_GV7DSBXmp7GrIivo626IBjvupId71tC6QteDs_VYRp4LB-2K1dxRy8WXDoPgq3SEP4y_5fm1GbfIfzn287uS8fqqMJCConbOMN16cySzFOM-H0sopOwFBnE6eQC24bDFLequ-gq6VeNtcjbyo-YpCT8G3YPLUmOsJKVAKo5UnMP0NH3KncYzEgdbyoE1bwrsDaR6LIlEmhO93SjN-edCyN1JLyXfQ0R-llsK3UGgDwdZVDFVAPD3-9dag7PxdEez-84L0mWjt_5Fqra13RRn0opG_xPDWeAubU3scBCx7l6r2YP0g1VVrlNbQCB4Oq5SwkwjYhqezIkXL9Q7Q-GfuOnsgUgwjo
+www.tiktok.com	FALSE	/	FALSE	1767346284	living_user_id	696649615251
+.www.tiktok.com	TRUE	/	TRUE	1781336564	tiktok_webapp_theme_source	auto
+.tiktok.com	TRUE	/	TRUE	1770968564	tt_chain_token	zzo0CNOqnsDHjr9bO60gMA==
+.tiktok.com	TRUE	/	TRUE	0	tt_csrf_token	YBzxvrbP-F62g5AYRPYOYdKN-_9Z9FJrpYSo
+.tiktok.com	TRUE	/	TRUE	1786520556	sid_guard	5aad140dbf0113d06c1f1239422c5168%7C1755416556%7C15552000%7CFri%2C+13-Feb-2026+07%3A42%3A36+GMT
+.tiktok.com	TRUE	/	TRUE	1770968556	sid_ucp_v1	1.0.0-KDE3NDg1N2UzMmUwMjYwYTJkMTA1Y2YyODBjNGJlMzI2ZThiOTUzMTUKGgiqiLrArKmsuGYQ7I-GxQYYsws4AUDrB0gEEAQaB3VzZWFzdDgiIDVhYWQxNDBkYmYwMTEzZDA2YzFmMTIzOTQyMmM1MTY4
+.tiktok.com	TRUE	/	TRUE	1770968556	ssid_ucp_v1	1.0.0-KDE3NDg1N2UzMmUwMjYwYTJkMTA1Y2YyODBjNGJlMzI2ZThiOTUzMTUKGgiqiLrArKmsuGYQ7I-GxQYYsws4AUDrB0gEEAQaB3VzZWFzdDgiIDVhYWQxNDBkYmYwMTEzZDA2YzFmMTIzOTQyMmM1MTY4
+.www.tiktok.com	TRUE	/	FALSE	0	passport_fe_beating_status	true
+.tiktok.com	TRUE	/	FALSE	1786952566	odin_tt	4c21bb45dda608ae2d34aed5862f8bbe4cbcb55fcc1c4a413e46646877b7163cf85a72fb411147b6f419cbbe3adb2a00d87d3e93bb0b6f3d20f3db53a0c679ef91f4c684a74e7e46f4d9863e20bfba7f
+.tiktok.com	TRUE	/	TRUE	1786952567	ttwid	1%7CsanCxg7GJN49IwArf78HXQyv6raLceyBj4JMmCyPyY8%7C1755416566%7Ccfac57373d5be6acecd6c155fb8448bff5b8cfb3ac4a7606f4b9d88c250a353b
+.tiktok.com	TRUE	/	TRUE	1760600568	passport_csrf_token	ee57487ad08fae7fd639d11576a02931
+.tiktok.com	TRUE	/	TRUE	1760600568	passport_csrf_token_default	ee57487ad08fae7fd639d11576a02931
+.tiktok.com	TRUE	/	FALSE	1786952568	store-country-sign	MEIEDJfiI11Ix1P6TrLa2gQgbSxIHQ2ON1l18cv6HHoVaO5rb8aYsmBlC6c4hEJsiZAEEF8n1W5PlQudAvQhQ-QvGfs
+.tiktok.com	TRUE	/	TRUE	0	s_v_web_id	verify_mefdp7wx_4s80z6u7_ONIz_41gF_ARc8_3s2vXOwqjufX
+www.tiktok.com	FALSE	/	FALSE	1763193527	msToken	93FKCcf4G2E-7V4ZxU7DUiTxVDmK6pPvMJkCzIJ17AIXwXMNxL-JXhwkXtrH1tmmnm7AchpYjPdiHe-OTWaN05fJMGxh-D1weDavsp6Pv8boTy5_QWjTuXI-WSi8ZvERpQBhhSMVr5scROdM8Zc9pp5rUQ==
+.tiktok.com	TRUE	/	TRUE	1756281633	msToken	USFx5I_C2a7CWVkU3V880N5PPyVoN5WnL2XFZLCkFqW5myucq2qAH8_SLirVKVukNxqc3a1TI9jhlRzTQSG8nCRuPx0ibiU_JIzubyHLund6JoR0VtbZnMWEeG5-fgaAcH_rc6pIoj5qPNCpIaQZhwkS_A==

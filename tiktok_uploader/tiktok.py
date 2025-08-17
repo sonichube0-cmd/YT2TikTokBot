@@ -1,7 +1,7 @@
 import time, requests, datetime, hashlib, hmac, random, zlib, json, datetime
 import requests, zlib, json, time, subprocess, string, secrets, os, sys
 from fake_useragent import FakeUserAgentError, UserAgent
-from requests_auth_aws_sigv4 import AWSSigV4
+from requests_aws4auth import AWS4Auth as AWSSigV4
 from tiktok_uploader.cookies import load_cookies_from_file
 from tiktok_uploader.Browser import Browser
 from tiktok_uploader.bot_utils import *
